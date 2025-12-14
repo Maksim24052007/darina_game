@@ -16,7 +16,7 @@ public class AudioController : MonoBehaviour
 
     private void Awake()
     {
-        if(PlayerPrefs.HasKey("MusicVolume"))
+        if (PlayerPrefs.HasKey("MusicVolume"))
         {
             MusicSFX.volume = PlayerPrefs.GetFloat("MusicVolume");
         }
@@ -78,5 +78,6 @@ public class AudioController : MonoBehaviour
         }
 
         PlayerPrefs.SetFloat("SoundVolume", SoundSFX.volume);
+        PlayerPrefs.Save(); //добавьте эту строку
     }
 }

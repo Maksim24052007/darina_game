@@ -1,20 +1,31 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class SoundController : MonoBehaviour
 {
-    private AudioSource _audio;
-
     public AudioClip ClickSound;
 
-    private void Start()
+    private float GetSoundVolume()
     {
-        _audio = GetComponent<AudioSource>();
+        GameObject go = GameObject.Find("AudioController");
+        if (go != null)
+        {
+            AudioController ac = go.GetComponent<AudioController>();
+            if (ac != null)
+            {
+                return ac.SoundSFX.volume;
+            }
+        }
+        return 1f; // по умолчанию
     }
 
     public void OnClickSoindButton()
     {
-        _audio.PlayOneShot(ClickSound);
+        float vol = GetSoundVolume();
+        if (vol <= 0.01f) return;
+
+        if (ClickSound != null)
+        {
+            AudioSource.PlayClipAtPoint(ClickSound, Vector3.zero, vol);
+        }
     }
 }

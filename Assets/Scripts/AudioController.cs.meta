@@ -1,2 +1,19 @@
 fileFormatVersion: 2
 guid: 424f89749dc85a6408d9649588c5238f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - MusicSFX: {instanceID: 0}
+  - SoundSFX: {instanceID: 0}
+  - MusicOn: {fileID: 3598930749715039455, guid: f25fb7f944ae5e1409e5560e652c29b2, type: 3}
+  - MusicOff: {fileID: 9004228780359150199, guid: af43553d61136ef49923c01393108b53, type: 3}
+  - SoundOn: {fileID: -8954456701382030209, guid: 3ccf46bdb23d83c4490172a45e461d4c, type: 3}
+  - SoundOff: {fileID: 6443511018445630997, guid: 4273e3d77f5b06f449cb3a6cc043b3c9, type: 3}
+  - MusicButton: {instanceID: 0}
+  - SoundButton: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
